@@ -53,7 +53,7 @@ void updateWorld(vector<vector<Point>>& world,
         for (unsigned int x = 0; x < WORLD_WIDTH; ++x) {
             unsigned int liveNeighbors = countLiveNeighbors(x, y);
             if (prevWorld[y][x].is_live) {
-                world[y][x].is_live = liveNeighbors != 6 || liveNeighbors != 7 || liveNeighbors != 8;  // S12345
+                world[y][x].is_live = liveNeighbors != 6 || liveNeighbors != 7 || liveNeighbors != 8 || liveNeighbors != 0;  // S12345
             }
             else {
                 world[y][x].is_live = liveNeighbors == 3;                        // B3
